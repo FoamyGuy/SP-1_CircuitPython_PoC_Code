@@ -1,0 +1,3 @@
+# The only third-party dependency. 3.5 is the first release with the
+# ListPortInfo.vid/pid attributes populated consistently on all three platforms.
+pyserial>=3.5
